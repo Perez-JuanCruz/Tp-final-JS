@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pizzería - Simulador JS</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://cdn.jsdelivr.net/npm/luxon@3.4.4/build/global/luxon.min.js"></script>
+</head>
+<body>
+
+    <header>
+        <h1>Pizzería "El Buen Sabor"</h1>
+    </header>
+
+    <main class="contenedor-principal">
+        <section class="productos">
+            <h2>Nuestro Menú</h2>
+            <div id="contenedor-productos" class="contenedor-productos">
+                </div>
+        </section>
+
+        <aside class="carrito-seccion">
+            <h2>Tu Pedido</h2>
+            <div id="contenedor-carrito">
+                </div>
+            
+            <div class="total-compra">
+                <h3>Total: $<span id="precio-total">0</span></h3>
+            </div>
+            
+            <button id="btn-vaciar" class="btn-vaciar">Vaciar Carrito</button>
+
+            <form id="formulario-compra" class="form-envio">
+                <h3>Datos de envío</h3>
+                <input type="text" id="nombre-cliente" value="Juan Pérez" required>
+                <input type="text" id="direccion-cliente" value="Calle Falsa 1234" required>
+                <button type="submit" class="btn-comprar">Confirmar Pedido</button>
+            </form>
+        </aside>
+    </main>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

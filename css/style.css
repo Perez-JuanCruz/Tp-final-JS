@@ -1,0 +1,174 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #ecebf0;
+}
+
+header {
+    background-color: #fd4653;
+    color: white;
+    text-align: center;
+    padding: 1.5rem;
+}
+
+.contenedor-principal {
+    display: flex;
+    max-width: 1200px;
+    margin: 20px auto;
+    gap: 20px;
+    padding: 0 15px;
+}
+
+.productos {
+    flex: 2;
+}
+
+.contenedor-productos {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(200px, 1fr));
+    gap: 15px;
+    margin-top: 15px;
+}
+
+.tarjeta-producto {
+    background: white;
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    height: 100%;
+}
+
+.tarjeta-producto img {
+    max-width: 100%;
+    border-radius: 5px;
+}
+
+.tarjeta-producto button {
+    margin-top: auto;
+    background-color: #0275d8;
+    color: white;
+    border: none;
+    padding: 8px 12px;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+}
+
+.carrito-seccion {
+    flex: 1;
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+    height: fit-content;
+}
+
+.item-carrito {
+    display: flex;
+    align-items: center;
+    border-bottom: 1px solid #ddd;
+    padding: 10px 0;
+    gap: 15px;
+}
+
+.item-carrito > div:first-child {
+    flex: 1;
+    min-width: 0;
+}
+
+.item-carrito > div:first-child p {
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.controles-cantidad {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.controles-cantidad button {
+    width: 25px;
+    height: 25px;
+    background-color: #ddd;
+    border: none;
+    cursor: pointer;
+    border-radius: 3px;
+    font-weight: bold;
+}
+
+.controles-cantidad input {
+    width: 40px;
+    text-align: center;
+    padding: 3px;
+    border: 1px solid #ddd;
+    border-radius: 3px;
+}
+
+.controles-cantidad input[type="number"]::-webkit-inner-spin-button,
+.controles-cantidad input[type="number"]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+.controles-cantidad input[type="number"] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}
+
+.btn-eliminar {
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    padding: 5px 8px;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.total-compra {
+    margin: 15px 0;
+    text-align: right;
+}
+
+.form-envio {
+    margin-top: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.form-envio input {
+    padding: 8px;
+    border: 1px solid #ddd;
+    border-radius: 4px;
+}
+
+.btn-comprar {
+    background-color: #5cb85c;
+    color: white;
+    border: none;
+    padding: 10px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.btn-vaciar {
+    background-color: #f0ad4e;
+    color: white;
+    border: none;
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 4px;
+    width: 100%;
+}
